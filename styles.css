@@ -203,6 +203,54 @@ h2 {
   padding-bottom: 0;
 }
 
+/* WORK IN PROGRESS SONG */
+
+.song-wip {
+  background: #e4e5e3;
+  border: 1px dashed #a5a7a5;
+  border-radius: 2px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  margin-top: .5rem;
+}
+
+.wip-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #656967;
+  margin-bottom: 1.5rem;
+}
+
+.wip-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #858985;
+  flex-shrink: 0;
+}
+
+.wip-heading {
+  font: italic 1.5rem/1.1 var(--serif);
+  color: #777a77;
+  margin-bottom: .35rem;
+}
+
+.song-wip h3 {
+  margin-bottom: .75rem;
+}
+
+.song-wip .song-description {
+  color: #626562;
+}
+
+.song-wip .demo-player {
+  margin-top: 1.25rem;
+}
+
 /* Retained for any other SoundCloud players */
 
 .demo-player {
@@ -299,6 +347,9 @@ h2 {
   outline-color: #d9a5b2;
 }
 
+
+/* FOOTER */
+
 footer {
   border-top: 1px solid var(--line);
 }
@@ -382,6 +433,10 @@ footer a {
 
   .song .demo-player {
     height: 166px;
+  }
+
+  .song-wip {
+    padding: 1.5rem;
   }
 
   .site-header {

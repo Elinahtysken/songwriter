@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Songs for Artists | Elina Tyskling – Songwriter</title>
+
+  <meta name="description" content="Looking for original songs? Elina Tyskling is an independent songwriter in Stockholm, writing original lyrics and melodies for artists and singers.">
+
+  <link rel="canonical" href="https://elinatysklingmusic.com/songs-for-artists.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Reuses the stylesheet from your existing website -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+  <header class="site-header frame">
+
+    <a class="wordmark" href="index.html">
+      Elina Tyskling
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html#demos">Demos</a>
+      <a href="index.html#example-lyrics">Example Lyrics</a>
+      <a href="how-do-you-write-a-song.html">How to write a song</a>
+      <a href="index.html#work">Get in touch</a>
+    </nav>
+
+  </header>
+
+
+  <main class="frame">
+
+    <section class="section songs-for-artists">
+
+      <p class="eyebrow">For artists, singers &amp; fellow creatives</p>
+
+      <h1>
+        Songs for <em>Artists</em>
+      </h1>
+
+      <div class="copy">
+
+        <p>
+          Are you an artist who likes my songs?
+        </p>
+
+        <p>
+          I love, love, love talking to other artists and seeing where
+          our weird minds connect. There's something strange and wonderful
+          that happens when you allow yourself to just create together.
+          Somehow, you become more than the sum of your parts.
+        </p>
+
+        <p>
+          So, let me know if you'd like me to write you a song.
+        </p>
+
+        <p>
+          I promise it'll be nice. And just the right amount of dark.
+        </p>
+
+        <p>
+          <a href="mailto:elinamariatyskling@gmail.com">
+            Get in touch
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="frame" id="contact">
+
+    <span class="wordmark">
+      Elina Tyskling
+    </span>
+
+    <a href="mailto:elinamariatyskling@gmail.com">
+      elinamariatyskling@gmail.com
+    </a>
+
+  </footer>
+
+</body>
+</html>

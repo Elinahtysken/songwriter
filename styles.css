@@ -237,6 +237,19 @@ h2 {
   margin: 0 0 .65rem;
 }
 
+/* Clickable song titles */
+
+.song h4 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.song h4 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--rose);
+  text-underline-offset: .12em;
+}
+
 .song-description {
   max-width: 58ch;
   color: var(--muted);

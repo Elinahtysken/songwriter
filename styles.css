@@ -541,3 +541,19 @@ footer a {
     transition: none;
   }
 }
+
+.article-index ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.article-index li {
+  border-top: 1px solid var(--line);
+  padding-block: 1.5rem;
+}
+
+.article-index h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: .65rem;
+}

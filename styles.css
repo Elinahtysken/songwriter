@@ -574,3 +574,25 @@ footer a {
 .artist-demos { list-style: none; padding: 0; margin-block: 1.5rem; }
 .artist-demos li { border-top: 1px solid var(--line); padding-block: 1rem; }
 .artist-demos h3 { font: 400 clamp(1.7rem, 4vw, 2.4rem)/1.1 var(--serif); margin: 0 0 .4rem; }
+
+.feedback-quotes {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.feedback-quotes figure {
+  margin: 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--rose);
+}
+
+.feedback-quotes blockquote {
+  margin: 0;
+  font: 400 clamp(1.35rem, 3vw, 1.85rem)/1.25 var(--serif);
+}
+
+.feedback-quotes figcaption {
+  margin-top: .5rem;
+  color: var(--muted);
+  font-size: .9375rem;
+}

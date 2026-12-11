@@ -202,6 +202,13 @@ h2 {
   scroll-margin-top: 2rem;
 }
 
+#genre-experimental {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #d5ab71;
+  border-radius: .75rem;
+  background: #faf2e5;
+}
+
 .genre-heading {
   display: flex;
   align-items: center;

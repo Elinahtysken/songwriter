@@ -33,6 +33,9 @@
     .christmas a:focus-visible { outline-color: white; }
     .christmas .song-link { display:inline-block; padding:.1rem 0; background:transparent; color:inherit; font:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.14em }
     .christmas .song-link:hover { background:transparent; color:#bde8ff }
+    .christmas-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:.65rem }
+    .christmas .lyrics-link { color:#c4e8ff; background:transparent; box-shadow:inset 0 0 0 1px currentColor }
+    .christmas .lyrics-link:hover { background:#fff; color:#102035 }
   </style>
 </head>
 
@@ -54,7 +57,10 @@
     <h2 id="christmas-title"><span aria-hidden="true">❄︎</span> <a class="song-link" href="songs/blue-christmas.html" aria-label="Blue Christmas – listen and read lyrics">Blue Christmas</a></h2>
     <p>In the mood for a darker Christmas song?<br>
       If you’re feeling the holiday blues too, this one’s for you.</p>
-    <a href="https://soundcloud.com/elina-tyskling/elina-tyskling-blue-1" target="_blank" rel="noopener">Listen on SoundCloud ↗</a>
+    <div class="christmas-actions">
+      <a href="https://soundcloud.com/elina-tyskling/elina-tyskling-blue-1" target="_blank" rel="noopener">Listen on SoundCloud ↗</a>
+      <a class="lyrics-link" href="songs/blue-christmas.html">Read lyrics →</a>
+    </div>
   </aside>
 
   <main class="frame">
